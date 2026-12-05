@@ -1,13 +1,12 @@
 id,title,score,comments,time
-50768834,My OpenAI Dot made a discovery without me asking,451,185,2026-12-05 00:32:42
-50769342,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf],159,84,2026-12-05 01:56:13
-50762585,Did AI rediscover a cryptographic attack NSA had known since 2015?,851,592,2026-12-04 16:00:11
-50767519,OpenAI's matrix multiplication paper solved a harder problem in computer science,150,23,2026-12-04 22:01:24
-50764475,Claude still falls for old jailbreak exploits,342,192,2026-12-04 18:03:19
-50757517,Intellectual Debt After Generative AI,548,374,2026-12-04 07:24:44
-50769052,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,61,45,2026-12-05 01:02:50
-50770682,OpenAI hasn't proved P=BQP,7,0,2026-12-05 05:43:25
-50760520,Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill),588,327,2026-12-04 13:35:38
-50770069,"UBS: 3,302 billionaires now hold almost $20T wealth",38,53,2026-12-05 03:53:54
-50766754,Show HN: AI tools that run in browser via WebGPU with no uploads,33,11,2026-12-04 20:58:12
-50756452,Plain Text Accounting,182,71,2026-12-04 04:29:23
+50775641,Joint statement from Anthropic and OpenAI on recent advances in cryptography,456,380,2026-12-05 17:22:31
+50773867,"AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",71,23,2026-12-05 14:23:49
+50773105,OpenAI mcpfs: MCP Filesystem Tools,88,46,2026-12-05 13:06:08
+50735798,13 Years' Data Fuels NASA's Prithvi AI Model,5,0,2026-12-02 20:40:43
+50757517,Intellectual Debt After Generative AI,670,452,2026-12-04 07:24:44
+50774533,AI Cyberattack on the Government of Canada has left defence vulnerable,67,10,2026-12-05 15:34:07
+50768834,My OpenAI Dot made a discovery without me asking,787,403,2026-12-05 00:32:42
+50775498,Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning,38,3,2026-12-05 17:04:27
+50776770,AI is to academic research what the tractor was to farming,7,1,2026-12-05 19:11:37
+50762585,Did AI rediscover a cryptographic attack NSA had known since 2015?,972,658,2026-12-04 16:00:11
+50769052,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,254,176,2026-12-05 01:02:50

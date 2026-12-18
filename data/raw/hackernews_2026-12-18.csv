@@ -1,11 +1,10 @@
 id,title,score,comments,time
-50948647,"Lies, Damned Lies, and AI Benchmarks",120,42,2026-12-18 08:44:07
-50947359,Open-source ~30 MB Go alternative to OpenAI Skydive,147,72,2026-12-18 05:30:04
-50931799,"Gmail ""Send as"" for third-party accounts is staying",345,146,2026-12-17 06:42:36
-50939439,"1Password autofill leaked name, email and partial card numbers",494,244,2026-12-17 17:43:42
-50946994,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,72,30,2026-12-18 04:32:10
-50944080,Pangram Bounty Claimed,242,186,2026-12-17 22:46:08
-50936177,Ask HN: Google disabled my company's billing mail out of the blue,723,291,2026-12-17 14:24:41
-50943225,macOS securityd hands the System keychain master key to any process,83,19,2026-12-17 21:44:11
-50935626,"If AI takes all the jobs, what will people do all day?",147,392,2026-12-17 13:40:46
-50949205,"When the U.S. Military Implemented AI, Civilian Deaths Rose",10,0,2026-12-18 09:50:47
+50948647,"Lies, Damned Lies, and AI Benchmarks",428,164,2026-12-18 08:44:07
+50955630,"M 7.1 – East of Hokkaido, Japan",127,22,2026-12-18 18:48:12
+50954030,Ask HN: What is the point of LICENCE in the AI age?,99,144,2026-12-18 16:59:32
+50920672,Faster Monte Carlo with Rust's Algebraic Floats,8,2,2026-12-16 15:02:11
+50955160,Major US retailers pull AI chatbot toys after troubling consumer tests,84,47,2026-12-18 18:16:57
+50931799,"Gmail ""Send as"" for third-party accounts is staying",488,191,2026-12-17 06:42:36
+50947359,Open-source ~30 MB Go alternative to OpenAI Skydive,267,115,2026-12-18 05:30:04
+50946994,Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999,133,59,2026-12-18 04:32:10
+50944080,Pangram Bounty Claimed,311,245,2026-12-17 22:46:08
